@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080706">
+<title>Frontier AI Companies & Products</title>
+<style>
+:root{--bg:#080706;--panel:#14110c;--panel2:#1b160e;--gold:#d7ad55;--light:#f5d98d;--muted:#b9ad96;--line:rgba(215,173,85,.24);--white:#f7f3eb}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -20%,#39270e 0%,#100d08 38%,var(--bg) 72%);color:var(--white);font-family:Inter,Segoe UI,Arial,sans-serif;min-height:100vh}
+.wrap{max-width:1450px;margin:auto;padding:48px 28px 60px}
+header{text-align:center;margin:0 auto 34px}
+.kicker{color:var(--gold);font-size:11px;letter-spacing:4px;text-transform:uppercase;font-weight:800}
+h1{font-size:clamp(32px,5vw,62px);line-height:1.04;margin:13px 0 12px;letter-spacing:-2px;background:linear-gradient(100deg,#fff0bb 5%,#d7ad55 48%,#fff0bb 92%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:#ddd2bd;font-size:clamp(14px,2vw,18px);margin:0}
+.stamp{display:inline-block;margin-top:22px;padding:9px 22px;border:1px solid var(--gold);border-radius:99px;color:var(--light);font-size:12px;font-weight:800;letter-spacing:1.4px}
+.legend{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 22px;margin:26px auto 30px;color:var(--muted);font-size:12px}
+.legend b{color:var(--light);letter-spacing:.7px}
+.table-shell{border:1px solid rgba(215,173,85,.35);border-radius:20px;overflow:hidden;background:rgba(12,10,7,.82);box-shadow:0 20px 70px #0009}
+.grid{display:grid;grid-template-columns:1.12fr 1.12fr 1fr 1.35fr 1.2fr;align-items:stretch}
+.head{background:linear-gradient(110deg,#b47c25,#f2ce75,#b47c25);color:#120d05;font-weight:900;text-transform:uppercase;font-size:12px;letter-spacing:1px}
+.head>div{padding:17px 15px}
+.company{display:flex;align-items:center;gap:14px;min-width:0}
+.logo-link{width:48px;height:48px;flex:0 0 48px;border-radius:14px;background:#090806;border:1px solid rgba(245,217,141,.42);display:grid;place-items:center;transition:.2s;overflow:hidden}
+.logo-link:hover{transform:translateY(-3px) scale(1.06);box-shadow:0 0 22px #d7ad5570;border-color:var(--light)}
+.logo-link img{width:30px;height:30px;object-fit:contain}
+.company-name{font-size:16px;font-weight:800;line-height:1.2}
+.row{border-top:1px solid var(--line);background:linear-gradient(105deg,rgba(255,255,255,.035),rgba(215,173,85,.025));transition:background .2s}
+.row:hover{background:linear-gradient(105deg,rgba(215,173,85,.12),rgba(255,255,255,.035))}
+.cell{padding:18px 15px;display:flex;align-items:center;min-width:0;font-size:14px;line-height:1.45}
+.product{display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+a.product-link{color:#f8e8c2;text-decoration:none;border-bottom:1px dotted rgba(245,217,141,.5);font-weight:650}
+a.product-link:hover{color:#fff;text-shadow:0 0 12px #d7ad55}
+small{color:#a99b82;font-size:11px;line-height:1.35}
+.tag{display:inline-flex;border:1px solid rgba(215,173,85,.28);border-radius:99px;padding:4px 8px;color:var(--light);font-size:10px;letter-spacing:.6px;text-transform:uppercase;margin:2px 4px 2px 0}
+.note{margin:18px 2px 0;color:#9f927b;font-size:11px;line-height:1.6;text-align:center}
+footer{text-align:center;margin-top:34px;color:#9b8d76;font-size:12px}
+footer strong{color:var(--gold)}
+@media(max-width:900px){
+ .wrap{padding:34px 14px}.table-shell{border-radius:14px}
+ .head{display:none}.grid{grid-template-columns:1fr}
+ .row{padding:14px 14px 8px}
+ .cell{padding:8px 2px;display:block}
+ .cell:before{display:block;color:var(--gold);font-size:10px;font-weight:900;letter-spacing:1px;text-transform:uppercase;margin-bottom:4px}
+ .cell:nth-child(1):before{content:"COMPANY"}
+ .cell:nth-child(2):before{content:"MODEL FAMILY"}
+ .cell:nth-child(3):before{content:"CHAT"}
+ .cell:nth-child(4):before{content:"AGENT / WORKFLOW"}
+ .cell:nth-child(5):before{content:"CODING"}
+ .company{padding-bottom:5px}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header>
+ <div class="kicker">AI landscape • interactive directory</div>
+ <h1>Frontier AI Companies<br>&amp; Products</h1>
+ <p class="sub">Explore the companies building leading models, chat assistants, agents and coding tools.</p>
+ <div class="stamp">CLICK A LOGO FOR THE MAIN AI PRODUCT</div>
+</header>
+<div class="legend"><span><b>MODEL</b> &nbsp;Underlying AI family</span><span><b>CHAT</b> &nbsp;Conversational assistant</span><span><b>AGENT</b> &nbsp;Multi-step task workflow</span><span><b>CODING</b> &nbsp;Developer tool</span></div>
+
+<section class="table-shell" aria-label="Interactive frontier AI company directory">
+ <div class="grid head"><div>Company · click logo</div><div>Model family</div><div>Chat product</div><div>Agent / workflow</div><div>Coding tool</div></div>
+
+ <div class="grid row">
+  <div class="cell"><div class="company"><a class="logo-link" href="https://chatgpt.com/" target="_blank" rel="noopener" aria-label="Open ChatGPT"><img src="images/open-ai-logo.png" alt="OpenAI logo"></a><span class="company-name">OpenAI</span></div></div>
+  <div class="cell"><div class="product">GPT family <small>See official model updates</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT ↗</a></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT Work ↗</a><small>Work and computer-use workflows</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://chatgpt.com/codex" target="_blank" rel="noopener">Codex ↗</a></div></div>
+ </div>
+
+ <div class="grid row">
+  <div class="cell"><div class="company"><a class="logo-link" href="https://gemini.google.com/" target="_blank" rel="noopener" aria-label="Open Gemini"><img src="images/google-logo.png" alt="Google logo"></a><span class="company-name">Google DeepMind</span></div></div>
+  <div class="cell"><div class="product">Gemini family <small>See current model lineup</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini ↗</a></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://antigravity.google/" target="_blank" rel="noopener">Google Antigravity ↗</a><small>Agentic development environment</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://antigravity.google/" target="_blank" rel="noopener">Antigravity ↗</a></div></div>
+ </div>
+
+ <div class="grid row">
+  <div class="cell"><div class="company"><a class="logo-link" href="https://claude.ai/" target="_blank" rel="noopener" aria-label="Open Claude"><img src="images/anthropic-logo.png" alt="Anthropic logo"></a><span class="company-name">Anthropic</span></div></div>
+  <div class="cell"><div class="product">Claude family <small>Opus · Sonnet · Haiku</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://claude.ai/" target="_blank" rel="noopener">Claude ↗</a></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://claude.com/product/cowork" target="_blank" rel="noopener">Claude Cowork ↗</a><small>Desktop and task-oriented workflows</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://docs.anthropic.com/en/docs/claude-code/overview" target="_blank" rel="noopener">Claude Code ↗</a></div></div>
+ </div>
+
+ <div class="grid row">
+  <div class="cell"><div class="company"><a class="logo-link" href="https://copilot.microsoft.com/" target="_blank" rel="noopener" aria-label="Open Microsoft Copilot"><img src="images/microsoft-logo.png" alt="Microsoft logo"></a><span class="company-name">Microsoft</span></div></div>
+  <div class="cell"><div class="product">Phi / MAI families <small>Microsoft models and partner models</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Microsoft Copilot ↗</a></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://www.microsoft.com/en-us/microsoft-copilot" target="_blank" rel="noopener">Copilot experiences ↗</a><small>Work and Microsoft 365 workflows</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://github.com/features/copilot" target="_blank" rel="noopener">GitHub Copilot ↗</a></div></div>
+ </div>
+
+ <div class="grid row">
+  <div class="cell"><div class="company"><a class="logo-link" href="https://grok.com/" target="_blank" rel="noopener" aria-label="Open Grok"><img src="images/xai-logo.png" alt="xAI logo"></a><span class="company-name">xAI</span></div></div>
+  <div class="cell"><div class="product">Grok family <small>See current Grok models</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://grok.com/" target="_blank" rel="noopener">Grok ↗</a></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://grok.com/" target="_blank" rel="noopener">Grok agent features ↗</a><small>Agent capabilities within Grok</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://x.ai/api" target="_blank" rel="noopener">xAI API / coding models ↗</a></div></div>
+ </div>
+
+ <div class="grid row">
+  <div class="cell"><div class="company"><a class="logo-link" href="https://www.meta.ai/" target="_blank" rel="noopener" aria-label="Open Meta AI"><img src="images/meta-logo.png" alt="Meta logo"></a><span class="company-name">Meta</span></div></div>
+  <div class="cell"><div class="product">Llama family <small>Open-weight model ecosystem</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://www.meta.ai/" target="_blank" rel="noopener">Meta AI ↗</a></div></div>
+  <div class="cell"><div class="product">Meta AI assistant <small>Assistant features vary by product and region</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://llama.com/" target="_blank" rel="noopener">Llama developer hub ↗</a></div></div>
+ </div>
+
+ <div class="grid row">
+  <div class="cell"><div class="company"><a class="logo-link" href="https://chat.deepseek.com/" target="_blank" rel="noopener" aria-label="Open DeepSeek"><img src="images/deepseek-logo.png" alt="DeepSeek logo"></a><span class="company-name">DeepSeek</span></div></div>
+  <div class="cell"><div class="product">DeepSeek model family <small>Reasoning and general-purpose models</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://chat.deepseek.com/" target="_blank" rel="noopener">DeepSeek Chat ↗</a></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://platform.deepseek.com/" target="_blank" rel="noopener">API / tool workflows ↗</a><small>Build agent workflows with the API</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://github.com/deepseek-ai" target="_blank" rel="noopener">DeepSeek developer projects ↗</a></div></div>
+ </div>
+
+ <div class="grid row">
+  <div class="cell"><div class="company"><a class="logo-link" href="https://chat.mistral.ai/" target="_blank" rel="noopener" aria-label="Open Le Chat"><img src="images/mistral-logo.png" alt="Mistral AI logo"></a><span class="company-name">Mistral AI</span></div></div>
+  <div class="cell"><div class="product">Mistral model family <small>Large · Medium · Small and more</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://chat.mistral.ai/" target="_blank" rel="noopener">Le Chat ↗</a></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://mistral.ai/products/agents" target="_blank" rel="noopener">Mistral Agents ↗</a><small>Build and deploy AI agents</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://mistral.ai/news/vibe" target="_blank" rel="noopener">Mistral Vibe ↗</a></div></div>
+ </div>
+
+ <div class="grid row">
+  <div class="cell"><div class="company"><a class="logo-link" href="https://www.perplexity.ai/" target="_blank" rel="noopener" aria-label="Open Perplexity"><img src="images/perplexity-logo.png" alt="Perplexity logo"></a><span class="company-name">Perplexity</span></div></div>
+  <div class="cell"><div class="product">Sonar family <small>Search-grounded AI models</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://www.perplexity.ai/" target="_blank" rel="noopener">Perplexity ↗</a></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://www.perplexity.ai/computer" target="_blank" rel="noopener">Perplexity Computer ↗</a><small>Multi-step research and task workflows</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://docs.perplexity.ai/" target="_blank" rel="noopener">Sonar API / developer tools ↗</a></div></div>
+ </div>
+
+ <div class="grid row">
+  <div class="cell"><div class="company"><a class="logo-link" href="https://chat.qwen.ai/" target="_blank" rel="noopener" aria-label="Open Qwen"><img src="images/alibaba-logo.png" alt="Alibaba Cloud logo"></a><span class="company-name">Alibaba Cloud</span></div></div>
+  <div class="cell"><div class="product">Qwen family <small>Open and hosted model ecosystem</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://chat.qwen.ai/" target="_blank" rel="noopener">Qwen Chat ↗</a></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://www.alibabacloud.com/en/solutions/generative-ai" target="_blank" rel="noopener">Alibaba Cloud AI ↗</a><small>Model services and agent building</small></div></div>
+  <div class="cell"><div class="product"><a class="product-link" href="https://github.com/QwenLM/qwen-code" target="_blank" rel="noopener">Qwen Code ↗</a></div></div>
+ </div>
+</section>
+
+<p class="note">Product names, model families and availability change frequently. Links open the providers' own sites in a new tab. Some agent or coding capabilities may require a subscription, developer account, or regional access.</p>
+<footer><strong>FRONTIER AI DIRECTORY</strong> · An interactive quick-reference guide</footer>
+</main>
+</body>
+</html>
