@@ -12,12 +12,11 @@ FRONTIER AI DIRECTORY
 
 
 
-<p align="center">
-  <a href="https://tchidley.github.io/frontier-ai-directory/">
-    <strong>🌐 VISIT THE FRONTIER AI DIRECTORY</strong>
-  </a>
-</p>
 
+
+<p align="center">
+  https://tchidley.github.io/frontier-ai-directory/
+</p>
 
 
 ### Explore the companies, models, assistants, agents, and coding tools shaping artificial intelligence.
