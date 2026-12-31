@@ -2,13 +2,14 @@
 
 
 
-<h1>
-<img src="images/chemmy-t-logo-1mb.png" alt="Chemmy T logo" height="50" />
-&nbsp;&nbsp;&nbsp;
-<span style="font-size:72px;">FRONTIER AI DIRECTORY</span>
-&nbsp;&nbsp;&nbsp;
-<img src="images/chemmy-t-logo-1mb.png" alt="Chemmy T logo" height="50" />
+<h1 style="font-size:48px;">
+<img src="images/chemmy-t-logo-1mb.png" alt="Chemmy T logo" height="48" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+FRONTIER AI DIRECTORY
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="images/chemmy-t-logo-1mb.png" alt="Chemmy T logo" height="48" />
 </h1>
+
 
 
 
