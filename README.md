@@ -1,6 +1,7 @@
 <div align="center">
 
-# <img src="images/chemmy-t-logo-1mb.png" alt="Chemmy T logo" height="42" /> FRONTIER AI DIRECTORY
+
+# <img src="images/chemmy-t-logo-1mb.png" alt="Chemmy T logo" height="42" /> FRONTIER AI DIRECTORY <img src="images/chemmy-t-logo-1mb.png" alt="Chemmy T logo" height="42" />
 
 ### Explore the companies, models, assistants, agents, and coding tools shaping artificial intelligence.
 
