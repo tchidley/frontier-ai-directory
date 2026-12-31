@@ -12,6 +12,11 @@ FRONTIER AI DIRECTORY
 
 
 
+<p align="center">
+  <a href="https://tchidley.github.io/frontier-ai-directory/">
+    <strong>🌐 VISIT THE FRONTIER AI DIRECTORY</strong>
+  </a>
+</p>
 
 
 
